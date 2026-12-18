@@ -1,6 +1,6 @@
-{
+﻿{
   "name": "dsh-content-library",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A local-first content library reader for DeepSeek Harness: search, read, cite, and export entries from a folder of Markdown files with index.json.",
   "type": "module",
   "license": "MIT",
@@ -14,14 +14,14 @@
     "markdown",
     "wechat"
   ],
-  "author": "LiMbOb",
+  "author": "limbolb",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/limbob/dsh-content-library.git"
+    "url": "git+https://github.com/limbolb/dsh-content-library.git"
   },
-  "homepage": "https://github.com/limbob/dsh-content-library#readme",
+  "homepage": "https://github.com/limbolb/dsh-content-library#readme",
   "bugs": {
-    "url": "https://github.com/limbob/dsh-content-library/issues"
+    "url": "https://github.com/limbolb/dsh-content-library/issues"
   },
   "engines": {
     "dsh": "^0.3.0-rc.2",

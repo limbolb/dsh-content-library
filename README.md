@@ -57,7 +57,7 @@ npm pack --dry-run
 
 ## 发布与上架
 
-见 [docs/PUBLISHING.md](docs/PUBLISHING.md)。仓库地址：<https://github.com/limbob/dsh-content-library>；`package.json` 的 `repository` 已指向该仓库。npm 包名 `dsh-content-library` 在编写时（2026-12-18）尚未被占用。
+见 [docs/PUBLISHING.md](docs/PUBLISHING.md)。仓库地址：<https://github.com/limbolb/dsh-content-library>；`package.json` 的 `repository` 已指向该仓库。npm 包：<https://www.npmjs.com/package/dsh-content-library>（已发布）。
 
 ## License
 

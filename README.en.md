@@ -57,7 +57,7 @@ Layout:
 
 ## Publishing
 
-See [docs/PUBLISHING.md](docs/PUBLISHING.md). Repository: <https://github.com/limbob/dsh-content-library>; the `repository` field in `package.json` points to it. The npm name `dsh-content-library` was unclaimed on 2026-12-18.
+See [docs/PUBLISHING.md](docs/PUBLISHING.md). Repository: <https://github.com/limbolb/dsh-content-library>; the `repository` field in `package.json` points to it. npm package: <https://www.npmjs.com/package/dsh-content-library> (published).
 
 ## License
 

@@ -2,30 +2,22 @@
 
 本文件按 2026-12-18 查到的 [awesome-dsh-plugin 贡献指南](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/blob/main/contributing.md) 整理。投稿规则以官方指南为准。
 
-## 1. 已完成的仓库准备
+## 1. 仓库与代码
 
-公开仓库已创建：<https://github.com/limbob/dsh-content-library>
+公开仓库已创建：<https://github.com/limbolb/dsh-content-library>（owner 是 `limbolb`，注意拼写）。
 
 `package.json` 里已填好：
 
 ```json
-"author": "LiMbOb",
-"repository": { "type": "git", "url": "git+https://github.com/limbob/dsh-content-library.git" },
-"homepage": "https://github.com/limbob/dsh-content-library#readme",
-"bugs": { "url": "https://github.com/limbob/dsh-content-library/issues" }
+"author": "limbolb",
+"repository": { "type": "git", "url": "git+https://github.com/limbolb/dsh-content-library.git" },
+"homepage": "https://github.com/limbolb/dsh-content-library#readme",
+"bugs": { "url": "https://github.com/limbolb/dsh-content-library/issues" }
 ```
 
-还需要在网页上做两件事：
+待办：
 
-1. **推送代码**：在 `F:\个性化尝试\dsh-content-library` 目录执行：
-   ```sh
-   git init -b main
-   git add -A
-   git commit -m "Initial commit: dsh-content-library 0.1.0"
-   git remote add origin https://github.com/limbob/dsh-content-library.git
-   git push -u origin main
-   ```
-   通过 GitHub 桌面端 / 网页上传也可以，但仓库根必须保留 `package.json`、`cordis.patch.yml`、`index.js`、`client.js`、`src/`、`locale/`。
+1. 把修正后的文件（`package.json`、`README.md`、`README.en.md`、`docs/PUBLISHING.md`）更新到 GitHub 仓库：在 `F:\个性化尝试\dsh-content-library` 执行 `git push origin main`，或在网页上重新上传这几个文件。仓库根必须保留 `package.json`、`cordis.patch.yml`、`index.js`、`client.js`、`src/`、`locale/`、`docs/`、`test/`。
 2. 打开仓库 **Settings → Topics**，添加 `dsh-plugin`。
 
 仓库创建需满 1 天才能通过投稿 CI（自动检查；满了再投即可，重新提交无影响）。
@@ -34,8 +26,10 @@
 
 本包没有第三方依赖、没有安装期构建脚本，适合直接发 npm。
 
+- `0.1.0` 已发布，但该版本的 `repository` 指向旧拼写的 `limbob`；当前 `package.json` 已升到 `0.1.1` 并指向 `limbolb`，需要重新发布一版。
+- npm 账号开启了两步验证：发布时使用带 **Bypass 2FA** 的 Granular Token（Read and write (publish and stage) / All packages），或加 `--otp=验证码`。
+
 ```sh
-npm login
 npm publish
 ```
 
@@ -45,10 +39,10 @@ npm publish
 npm view dsh-content-library dist-tags.latest dist.tarball
 ```
 
-- `dist-tags.latest` 应是 `0.1.0`，`dist.tarball` 应能下载。
+- `dist-tags.latest` 应是 `0.1.1`，`dist.tarball` 应能下载。
 - 新包首次发布有时会先出现 `0.0.0-stage` 占位，或 tarball 短暂 404；确认正常后再投稿。
-- 安装时若刚发布不满 24 小时，pnpm 可能解析到旧版本；指定版本号安装：`dsh plugin add dsh-content-library@0.1.0`。
-- 可用干净 profile 验证安装：`dsh plugin --profile <test-profile> add dsh-content-library@0.1.0`。
+- 安装时若刚发布不满 24 小时，pnpm 可能解析到旧版本；指定版本号安装：`dsh plugin add dsh-content-library@0.1.1`。
+- 可用干净 profile 验证安装：`dsh plugin --profile <test-profile> add dsh-content-library@0.1.1`。
 - 已发布的 npm 包，其 `repository` 字段必须指回上面这个 GitHub 仓库，市场才会把 npm 包与插件关联起来（本项目已配置）。
 
 ## 3. 可选：市场展示素材
@@ -62,11 +56,11 @@ npm view dsh-content-library dist-tags.latest dist.tarball
 
 ## 4. 提交到 awesome-dsh-plugin
 
-Fork `awesome-dsh-plugin/awesome-dsh-plugin`，在 `data/plugins/` 新增文件 `limbob__dsh-content-library.yml`：
+Fork `awesome-dsh-plugin/awesome-dsh-plugin`，在 `data/plugins/` 新增文件 `limbolb__dsh-content-library.yml`：
 
 ```yaml
-url: https://github.com/limbob/dsh-content-library
-name: limbob/dsh-content-library
+url: https://github.com/limbolb/dsh-content-library
+name: limbolb/dsh-content-library
 category: ui
 description:
   en: Local-first content library reader in the sidebar; search, filter, cite, and export Markdown entries from a folder you choose.

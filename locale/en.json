@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Content library",
+    "description": "Adds a Content library entry to the left sidebar. It reads a local library folder you choose (index.json plus entries/), searches by keyword, category, tag, and date, and shows summaries, key points, original text, and images. Images open enlarged, selected entries can be cited in a chat, citations can be copied, and a single entry can be exported as HTML in the current UI language. On first use, open Settings in the page header and choose the library folder; leave the export folder empty to use a sibling exports folder. The plugin makes no network requests of its own; citing or summarizing selected entries puts their content into a chat prompt, which is sent to your model provider when you send the chat. It writes only export output and your two folder settings. The RPC channel is restricted to the local owner. Unloading removes the entry and page.",
+    "detail": "docs/DETAIL.md"
+  }
+}

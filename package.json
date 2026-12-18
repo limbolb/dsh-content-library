@@ -1,0 +1,73 @@
+{
+  "name": "dsh-content-library",
+  "version": "0.1.0",
+  "description": "A local-first content library reader for DeepSeek Harness: search, read, cite, and export entries from a folder of Markdown files with index.json.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "content-library",
+    "knowledge-base",
+    "local-first",
+    "markdown",
+    "wechat"
+  ],
+  "author": "LiMbOb",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/limbob/dsh-content-library.git"
+  },
+  "homepage": "https://github.com/limbob/dsh-content-library#readme",
+  "bugs": {
+    "url": "https://github.com/limbob/dsh-content-library/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/run.js",
+    "check": "node --check index.js && node --check client.js && node --check src/library.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
